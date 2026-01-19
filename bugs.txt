@@ -1,0 +1,7 @@
+HTML:0 BUGS
+CSS:
+-its white not whit
+JavaScript:
+-the id is toggle not toggle
+-it is body not bod
+-there should be() after the function name
